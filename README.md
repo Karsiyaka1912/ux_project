@@ -1,8 +1,8 @@
 # Pop Out!: one place where a big friend group decides which event to go to
 
 Student: Yigit Ugurlu  ·  Platform: iOS
-Figma design file: <link, "anyone with the link can view">
-FigJam research board: <link, "anyone with the link can view">
+Figma design file: <link, https://www.figma.com/design/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=0-1&t=uy9UcmixqI7PGCee-1
+FigJam research board: <link, https://www.figma.com/board/ifW8qxGfnZpepKtGnXxnVv/ux-project-yigit?t=uy9UcmixqI7PGCee-1
 Prototype: <link, from step 6>
 
 ## The idea in one sentence
