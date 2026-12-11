@@ -2,9 +2,10 @@
 One place where a big friend group decides which event to go to
 
 Student: Yigit Ugurlu  ·  Platform: iOS
-Figma design file: https://www.figma.com/design/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=0-1&t=uy9UcmixqI7PGCee-1
-FigJam research board: https://www.figma.com/board/ifW8qxGfnZpepKtGnXxnVv/ux-project-yigit?t=uy9UcmixqI7PGCee-1
-Prototype: https://www.figma.com/proto/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=1-3&t=Z89XFtHuwH2SNOzF-1
+
+- Figma design file: https://www.figma.com/design/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=0-1&t=uy9UcmixqI7PGCee-1
+- FigJam research board: https://www.figma.com/board/ifW8qxGfnZpepKtGnXxnVv/ux-project-yigit?t=uy9UcmixqI7PGCee-1
+- Prototype: https://www.figma.com/proto/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=1-3&t=Z89XFtHuwH2SNOzF-1
 
 ## The idea in one sentence
 Pop Out! helps a large friend group (10 to 20 people) who go to rave and techno events together to see who wants to go to which event and who will drink, on the day they decide where to go.
