@@ -1,4 +1,5 @@
-# Pop Out!: one place where a big friend group decides which event to go to
+# Pop Out!
+One place where a big friend group decides which event to go to
 
 Student: Yigit Ugurlu  ·  Platform: iOS
 Figma design file: <link, https://www.figma.com/design/TvFHu24LunUqfGqHCYCTp3/ux-project-yigit?node-id=0-1&t=uy9UcmixqI7PGCee-1
